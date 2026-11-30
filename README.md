@@ -1,10 +1,10 @@
 <h1>Welcome to my Portfolio! <br/></h1>
-Click on Each Example to see Detailed Descriptions of Each Page of the Websites/Applications.
+Click on Each Example to see Detailed Descriptions of Each Page of the Projects.
 
 <h2>Previous Projects:</h2>
 
 - <b>A Study on Vulnerabilities in Connected Cars</b>
-  - [Project studying attack vectors in autonomous vehicles and a data comparison of associated CVEs](https://github.com/SamSandersProfessional/A-Study-on-Vulnerabilities-in-Connected-Cars)
+  - [Project Studying Attack Vectors in Autonomous Vehicles and a data Comparison of Associated CVEs](https://github.com/SamSandersProfessional/A-Study-on-Vulnerabilities-in-Connected-Cars)
     <img width="720" height="325" alt="image" src="https://github.com/user-attachments/assets/369146f0-cb0c-4b9c-9a82-f9225d505b6f" />
 
 </br>
