@@ -9,7 +9,7 @@ Click on Each Example to see Detailed Descriptions of Each Page of the Projects.
 </br>
 
 - <b>The Impact of Driver Assistance on Improving the Safety of Modern Vehicles</b>
-  - [Project Studying Advanced Driver Assistance Systems and Their Advantages in Modern Automotives](https://github.com/SamSandersProfessional/Driver-Assistance-on-Improving-the-Safety-of-Modern-Vehicles)
+  - [Project Investigating Advanced Driver Assistance Systems and Their Advantages in Modern Automotives](https://github.com/SamSandersProfessional/Driver-Assistance-on-Improving-the-Safety-of-Modern-Vehicles)
 </br>
 
 - <b>Critical Vulnerabilities Against Major Releases of LLMs</b>
