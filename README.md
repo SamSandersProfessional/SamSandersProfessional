@@ -3,6 +3,12 @@ Click on Each Example to see Detailed Descriptions of Each Page of the Websites/
 
 <h2>Previous Projects:</h2>
 
+- <b>A Study on Vulnerabilities in Connected Cars</b>
+  - [Project studying attack vectors in autonomous vehicles and a data comparison of associated CVEs](https://github.com/SamSandersProfessional/A-Study-on-Vulnerabilities-in-Connected-Cars)
+    <img width="720" height="325" alt="image" src="https://github.com/user-attachments/assets/369146f0-cb0c-4b9c-9a82-f9225d505b6f" />
+
+</br>
+
 - <b>Critical Vulnerabilities Against Major Releases of LLMs</b>
   - [Personal Project to Investigate if the Releases of Popular LLMs can have an Impact on Reported Vulnerabilties](https://github.com/SamSandersProfessional/Critical-Vulnerabilities-Against-Major-Releases-of-LLMs)
     <img width=80% height=80% alt="Critical Vulnerabilities Against Major Releases of LLMs" src="https://github.com/user-attachments/assets/161b330d-33f3-4dbb-b5b8-78e61cc57d38" />
