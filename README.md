@@ -8,6 +8,11 @@ Click on Each Example to see Detailed Descriptions of Each Page of the Projects.
     <img width="720" height="325" alt="image" src="https://github.com/user-attachments/assets/369146f0-cb0c-4b9c-9a82-f9225d505b6f" />
 </br>
 
+- <b>Password Brute Force Estimater</b>
+  - [Project Taking a Text Input and Estimating how Long it Would Take to Brute Force the Credential](https://github.com/SamSandersProfessional/PasswordStrengthChecker)
+    <img width="541" height="37" alt="image" src="https://github.com/user-attachments/assets/93bf0544-ece1-4190-9a91-2d5cef02fd7a" />
+</br>
+
 - <b>The Impact of Driver Assistance on Improving the Safety of Modern Vehicles</b>
   - [Project Investigating Advanced Driver Assistance Systems and Their Advantages in Modern Automotives](https://github.com/SamSandersProfessional/Driver-Assistance-on-Improving-the-Safety-of-Modern-Vehicles)
 </br>
@@ -23,7 +28,7 @@ Click on Each Example to see Detailed Descriptions of Each Page of the Projects.
 </br>
 
 - <b>UEA Kart Club Homepage Design</b>
-  - [Personal Project to Create an Interactive Homepage to Display Information About the Drivers on the Team using Event Listeners](https://github.com/SamSandersProfessional/UEAKartClubInitialDesign)
+  - [Personal Project to Create an Interactive Homepage to Display Information About the Drivers on the Team Using Event Listeners](https://github.com/SamSandersProfessional/UEAKartClubInitialDesign)
     <img width=100% height=100% alt="image" src="https://github.com/user-attachments/assets/3fb555ce-34c9-4a40-98ac-0e7894fb9578" />
 
 </br>
